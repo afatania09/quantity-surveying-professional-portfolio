@@ -1,0 +1,2 @@
+# Facing brickwork worked example
+Training exercise, not a real instruction or sourced rate. 10 m × 2.5 m wall less 2 m × 1.2 m opening = 22.6 m² geometric net area. Apply NRM2 rules before formal measurement. Direct resource cost £131.70/m²; 15% markup gives £151.455/m²; unrounded extension £3,422.883. Excludes lintels, cavity components, scaffolding, VAT and other separately measured works. Confirm brick specification, delivery, productivity and scope using merchant prices and contractor quotations. Do not double count markup at project level.
