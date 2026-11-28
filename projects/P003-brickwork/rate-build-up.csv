@@ -1,0 +1,6 @@
+resource,unit,quantity,price_gbp,waste_fraction,status
+Facing bricks,nr,60,0.90,0.05,illustrative
+Mortar,m2,1,8,0,illustrative
+Bricklayer,hour,1.5,32,0,illustrative
+Labourer,hour,0.75,20,0,illustrative
+Plant,m2,1,4,0,illustrative
