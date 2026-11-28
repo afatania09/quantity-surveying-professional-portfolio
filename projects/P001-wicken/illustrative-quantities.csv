@@ -1,0 +1,5 @@
+item,unit,quantity,rate,status
+Investigation allowance,item,1,2500,illustrative
+Trial pits,nr,3,600,illustrative
+Drain survey,item,1,350,illustrative
+Masonry repair,m2,20,150,illustrative
