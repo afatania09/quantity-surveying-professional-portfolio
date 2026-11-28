@@ -1,0 +1,2 @@
+# P002 — Loft conversion feasibility
+Training scenario; no actual dimensions supplied. Measure existing roof span, length, pitch, ridge height, floor area and openings. Record drawing revision and measurement basis. Separate demolition, structural steel, joists, roof covering, dormer, stairs, insulation, fire protection, services and finishes. Obtain engineer design before quantifying structural members. Compare retained roof versus replacement on equivalent scope. No client advice claimed.
