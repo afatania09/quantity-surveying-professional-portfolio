@@ -1,0 +1,2 @@
+# Interim valuation exercise
+Record contract sum, valuation date, measured completed work, eligible materials, approved variations, retention under actual contract, previous certificates and applicable tax. Reconcile cumulative gross valuation to net amount due. Check contractual notice deadlines and distinguish payment notice from pay less notice. Do not issue a certificate without authority. Record disputed items and supporting measurements.
