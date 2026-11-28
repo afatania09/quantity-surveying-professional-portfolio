@@ -1,0 +1,3 @@
+# Estimate basis
+Training scenario only; no measured quantities or market quotations yet. GBP, assumed UK domestic works. Rates in illustrative-quantities.csv are invented inputs for testing, not market evidence. Excludes underpinning, temporary works, relocation and unknown structural scope; therefore not a repair budget. Obtain engineer's design, site measurement and three comparable quotations before pricing. VAT assumption is a simplified sensitivity, not tax advice.
+Direct scenario cost: £7,650. Preliminaries 12%, risk 20%, fees 10% and VAT 20% are illustrative assumptions. Avoid double counting contractor overheads and risk. Record price date, location, source and inclusions for each verified rate.
