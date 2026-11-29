@@ -1,0 +1,4 @@
+risk,probability_assumption,low_impact_gbp,mode_impact_gbp,high_impact_gbp,mitigation,status
+Additional structural scope,0.4,10000,30000,80000,Engineer investigation,illustrative
+Drainage repairs,0.3,2000,6000,15000,CCTV survey,illustrative
+Temporary works,0.25,5000,10000,25000,Temporary works design,illustrative
