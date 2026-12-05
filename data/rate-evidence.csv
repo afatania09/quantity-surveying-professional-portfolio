@@ -1,1 +1,3 @@
 rate_id,description,unit,price_gbp,price_date,location,source_url,source_type,vat_basis,delivery_basis,scope,verification_status,publication_rights
+BR001,Edmonton red facing brick 215x100x65mm,nr,1.05,2026-12-05,UK online,https://www.wickes.co.uk/Products/Building-Materials/Bricks%2C-Blocks%20Lintels/Bricks/Facing-Bricks/c/1001108,retail listing,unconfirmed,excluded,material only,observed listing not quotation,public price fact
+BR002,Ashdown buff facing brick 215x100x65mm,nr,1.10,2026-12-05,UK online,https://www.wickes.co.uk/Products/Building-Materials/Bricks%2C-Blocks%20Lintels/Bricks/Facing-Bricks/c/1001108,retail listing,unconfirmed,excluded,material only,observed listing not quotation,public price fact
