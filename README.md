@@ -4,6 +4,8 @@ Professional quantity surveying portfolio aligned with RICS competencies, incorp
 ## Portfolio navigation
 - [Progressive case-study programme](projects/case-study-programme.md)
 - [C02 — bathroom renewal](projects/C02-bathroom/README.md)
+- [C05 — residential rear extension](projects/C05-rear-extension/README.md)
+- [C12 — Fendall and Maltby housing completion](projects/C12-fendall-maltby/README.md)
 - [C09 — Queens Road 3 office refurbishment](projects/C09-queens-road-office/README.md)
 - [Competency audit](competencies/audit.md)
 - [Wicken options](projects/P001-wicken/options-analysis.md)
