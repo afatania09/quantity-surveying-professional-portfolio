@@ -1,0 +1,8 @@
+id,risk,allocation_precontract,control,evidence_to_release,estimate_treatment
+R01,Hidden asbestos,Client investigation then defined contractor package,Competent refurbishment survey and specialist quotation,Survey scope verified and authorised method,Adverse package substitutes standard strip
+R02,Fragile roof,Designer and contractor according to actual appointment,Competent access and temporary works planning,Approved safety arrangements,Separate access package
+R03,Unclear structural condition,Client investigation and engineer,Condition assessment before altered loading,Engineer scope and design,Conditional steelwork allowance
+R04,Slab and drainage defects,Client investigation; contract allocation later,Investigate floor loading and drainage,Measured defects and specification,Patch scope plus adverse allowance
+R05,Operational disruption,Client and occupier coordination,Confirm occupation and possession,Agreed phasing,Excluded pending brief
+R06,Unpriced tender qualifications,QS and authorised client,Normalise exclusions and compare same scope,Written clarifications,Do not assume lowest tender
+R07,Changes and final account,Contract administrator and QS under actual terms,Authorised instruction and measured valuation,Change log and payment evidence,Separate funding reserve
