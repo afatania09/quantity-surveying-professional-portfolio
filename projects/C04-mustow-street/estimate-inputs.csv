@@ -1,0 +1,15 @@
+id,description,unit,quantity,rate_gbp,scenarios,basis
+D01,Independent non-invasive condition and moisture survey,allowance,1,650,investigate|targeted|extended,Assumed specialist fee
+D02,Drain CCTV and report,allowance,1,350,investigate|targeted|extended,Assumed specialist fee conditional on access
+D03,Targeted further moisture and timber assessment,allowance,1,500,investigate|targeted|extended,Assumed specialist fee not destructive work authority
+D04,Repair defective rainwater goods,m,8,55,targeted|extended,Assumed length and installed rate if defects confirmed
+D05,Local compatible pointing,m2,12,75,targeted|extended,Assumed area and rate subject to mortar diagnosis
+D06,Resolve external ground bridging locally,m,6,85,targeted|extended,Assumed length; check services and drainage
+D07,Local plaster removal and compatible reinstatement,m2,18,85,targeted,Assumed 6m x 1m plus 12m2; after diagnosis
+D08,Decorations to affected surface,m2,30,18,targeted,Assumed area after monitored drying
+D09,Mechanical extract upgrade,nr,1,450,targeted|extended,Assumed if ventilation test confirms need
+D10,Follow-up moisture assessment,allowance,1,300,targeted|extended,Assumed monitoring visit
+D11,Local floor timber remedial work,m2,12,210,extended,Assumed affected area; engineer or timber specialist scope
+D12,Extended compatible plaster reinstatement,m2,36,85,extended,Replaces D07; not additive
+D13,Extended decorations,m2,50,18,extended,Replaces D08; not additive
+D14,Additional drainage repair allowance,allowance,1,1800,extended,Conditional scope not a quotation
