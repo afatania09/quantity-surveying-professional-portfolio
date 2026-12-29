@@ -1,0 +1,4 @@
+scenario,works_direct,professional_fees,preliminaries,overhead_profit,contract,reserve,ex_vat,vat,inc_vat
+investigate,0.00,1500.00,0.00,0.00,0.00,300.00,1800.00,360.00,2160.00
+targeted,4370.00,1800.00,437.00,480.70,5287.70,1417.54,8505.24,1701.05,10206.29
+extended,10580.00,1800.00,1058.00,1163.80,12801.80,2920.36,17522.16,3504.43,21026.59
