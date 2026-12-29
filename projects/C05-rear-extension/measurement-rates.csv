@@ -1,0 +1,20 @@
+id,category,description,unit,measure,rate,basis
+E01,Facilitating,Clear shed and minor enabling works,lot,fixed,700,illustrative installed rate; not a supplier quote
+E02,Substructure,Excavate foundation trenches,m3,trench_excavation,110,illustrative installed rate; not a supplier quote
+E03,Substructure,Dispose trench spoil in situ equivalent,m3,trench_excavation,95,illustrative installed rate; not a supplier quote
+E04,Substructure,Concrete strip foundation allowance,m3,foundation_concrete,230,illustrative installed rate; not a supplier quote
+E05,Substructure,Below-ground walling allowance,m2,below_ground_wall,100,illustrative installed rate; not a supplier quote
+E06,Substructure,Ground-floor composite formation to screed excluding perimeter trenches and finish,m2,gross_floor,150,illustrative installed rate; not a supplier quote
+E07,Superstructure,Cavity wall above DPC composite external face,m2,net_wall,220,illustrative installed rate; not a supplier quote
+E08,Superstructure,Provisional structural support and temporary works for all openings,lot,fixed,2800,illustrative installed rate; not a supplier quote
+E09,Roof,Pitched roof composite structure insulation and covering gross area,m2,roof_gross,225,illustrative installed rate; not a supplier quote
+E10,Openings,Bifold door supply and installation,nr,fixed,3200,illustrative installed rate; not a supplier quote
+E11,Openings,Side window supply and installation,nr,two,500,illustrative installed rate; not a supplier quote
+E12,Openings,Rooflight extra over gross roof including flashing and trimming,nr,two,800,illustrative installed rate; not a supplier quote
+E13,Roof,Rainwater goods along rear eaves,m,eaves,55,illustrative installed rate; not a supplier quote
+E14,Finishes,Internal boarded and skimmed wall and roof faces allowance,m2,lining,32,illustrative installed rate; not a supplier quote
+E15,Finishes,Finished floor allowance,m2,internal_floor,55,illustrative installed rate; not a supplier quote
+E16,Finishes,Decoration allowance on same lined faces,m2,lining,18,illustrative installed rate; not a supplier quote
+E17,Services,Electrical and heating extension plus basic ventilation allowance,lot,fixed,2000,illustrative installed rate; not a supplier quote
+E18,External,Drainage alterations provisional allowance,lot,fixed,1600,illustrative installed rate; not a supplier quote
+E19,External,Making good existing junctions and local external works,lot,fixed,750,illustrative installed rate; not a supplier quote
