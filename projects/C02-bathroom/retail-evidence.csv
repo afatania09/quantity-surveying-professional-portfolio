@@ -1,0 +1,4 @@
+id,product,unit,displayed_gbp,retrieval_date,source,source_age_as_reported,vat_basis,delivery,status
+BA01,Wickes standard acrylic bath 1700x700 product 114008,nr,135,2026-12-29,https://www.wickes.co.uk/Wickes-Standard-Acrylic-Straight-Bath---1700-x-700mm/p/114008,last month,unconfirmed retail,excluded,cached result; other older result showed promotional price
+BA02,Wickes white gloss wall tile 225771 one square metre pack,pack,12,2026-12-29,https://www2.wickes.co.uk/Wickes-White-Gloss-Ceramic-Wall-Tile---250-x-200mm/p/225771,2 weeks,unconfirmed retail,excluded,cached result; wall only
+BA03,Wickes Portland basin with full pedestal 550mm,nr,60,2026-12-29,https://www.wickes.co.uk/Products/Bathrooms/Basins/Pedestal-Sinks%2BBasins/c/1001028?550+mm=550+mm,4 weeks,unconfirmed retail,excluded,cached category result; verify exact SKU and price
