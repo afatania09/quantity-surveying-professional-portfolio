@@ -1,0 +1,20 @@
+id,category,description,unit,quantity,rate_gbp,amount_gbp,basis
+E01,Facilitating,Clear shed and minor enabling works,lot,1,700,700.00,illustrative installed rate; not a supplier quote
+E02,Substructure,Excavate foundation trenches,m3,7.440,110,818.40,illustrative installed rate; not a supplier quote
+E03,Substructure,Dispose trench spoil in situ equivalent,m3,7.440,95,706.80,illustrative installed rate; not a supplier quote
+E04,Substructure,Concrete strip foundation allowance,m3,2.2320,230,513.36,illustrative installed rate; not a supplier quote
+E05,Substructure,Below-ground walling allowance,m2,5.5800,100,558.00,illustrative installed rate; not a supplier quote
+E06,Substructure,Ground-floor composite formation to screed excluding perimeter trenches and finish,m2,20,150,3000.00,illustrative installed rate; not a supplier quote
+E07,Superstructure,Cavity wall above DPC composite external face,m2,27.9,220,6138.00,illustrative installed rate; not a supplier quote
+E08,Superstructure,Provisional structural support and temporary works for all openings,lot,1,2800,2800.00,illustrative installed rate; not a supplier quote
+E09,Roof,Pitched roof composite structure insulation and covering gross area,m2,20.88061301782110035951550804,225,4698.14,illustrative installed rate; not a supplier quote
+E10,Openings,Bifold door supply and installation,nr,1,3200,3200.00,illustrative installed rate; not a supplier quote
+E11,Openings,Side window supply and installation,nr,2,500,1000.00,illustrative installed rate; not a supplier quote
+E12,Openings,Rooflight extra over gross roof including flashing and trimming,nr,2,800,1600.00,illustrative installed rate; not a supplier quote
+E13,Roof,Rainwater goods along rear eaves,m,5,55,275.00,illustrative installed rate; not a supplier quote
+E14,Finishes,Internal boarded and skimmed wall and roof faces allowance,m2,46.93981301782110035951550804,32,1502.07,illustrative installed rate; not a supplier quote
+E15,Finishes,Finished floor allowance,m2,16.2800,55,895.40,illustrative installed rate; not a supplier quote
+E16,Finishes,Decoration allowance on same lined faces,m2,46.93981301782110035951550804,18,844.92,illustrative installed rate; not a supplier quote
+E17,Services,Electrical and heating extension plus basic ventilation allowance,lot,1,2000,2000.00,illustrative installed rate; not a supplier quote
+E18,External,Drainage alterations provisional allowance,lot,1,1600,1600.00,illustrative installed rate; not a supplier quote
+E19,External,Making good existing junctions and local external works,lot,1,750,750.00,illustrative installed rate; not a supplier quote
