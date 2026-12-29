@@ -1,0 +1,9 @@
+id,risk,commercial_action,evidence_required,status
+C01,Uncertain legacy liabilities,Separate original ledger from new scope,Termination account; agreed scope and paid sums,Proposed
+C02,Double payment,Reconcile prior and current quantities,Valuation records and measured outstanding works,Proposed
+C03,Latent defects,Allocate liability explicitly and price contingency once,Condition review; contract risk schedule,Proposed
+C04,Performance bond uncertainty,Track claim and recovery separately,Instrument; legal assessment; actual receipts,Proposed
+C05,Incoming contractor capacity,Monitor resources and package commitments,Programme; cash and subcontract review,Proposed
+C06,Scope creep,Maintain formal instructions and forecast changes,Authorized change register and substantiation,Proposed
+C07,Payment before verification,Link valuations to completed scope and quality checks,Measurement; inspection records; notices,Proposed
+C08,Commissioning delays,Monitor completion dependencies and milestones,Test packs and handover log,Proposed
