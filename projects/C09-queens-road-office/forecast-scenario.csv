@@ -1,0 +1,6 @@
+id,description,ex_vat_gbp,status,not_evidence_of
+B01,Published works award,1426930,published benchmark,actual final account
+R01,Extra M&E scope,60000,hypothetical additional risk,actual variation
+R02,Concealed making good,35000,hypothetical additional risk,actual variation
+R03,Scope omission,-20000,hypothetical saving,actual variation
+F01,Scenario forecast total,1501930,derived illustrative forecast,actual forecast
