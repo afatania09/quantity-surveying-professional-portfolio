@@ -2,6 +2,9 @@
 Professional quantity surveying portfolio aligned with RICS competencies, incorporating real world construction projects, NRM cost planning, bills of quantities, procurement and commercial management
 
 ## Portfolio navigation
+- [Progressive case-study programme](projects/case-study-programme.md)
+- [C02 — bathroom renewal](projects/C02-bathroom/README.md)
+- [C09 — Queens Road 3 office refurbishment](projects/C09-queens-road-office/README.md)
 - [Competency audit](competencies/audit.md)
 - [Wicken options](projects/P001-wicken/options-analysis.md)
 - [Resource rate example](projects/P003-brickwork/worked-example.md)
