@@ -1,0 +1,19 @@
+id,description,unit,quantity,rate_gbp,scenarios,basis
+W01,Measured condition and structural assessment,allowance,1,4500,repair|renew|adverse,Assumed specialist allowance
+W02,Refurbishment asbestos survey and analytical provision,allowance,1,3000,repair|renew|adverse,Assumed specialist allowance; scope dependent
+W03,Roof access and protection package,allowance,1,15000,repair|renew|adverse,Assumed specialist package separate from general preliminaries
+W04,Local non-ACM roof covering repair,m2,150,95,repair,Assumed local defect extent and installed rate
+W05,Non-ACM roof removal,m2,610,22,renew,Assumed rounded roof area and rate
+W06,New insulated roof covering,m2,603,115,renew|adverse,610m2 gross less six assumed 1.2m2 rooflights rounded to nearest m2; verify specification
+W07,Specialist asbestos removal package,allowance,1,35000,adverse,Assumed alternative to W05; extent and method unknown
+W08,Rooflights compliant replacement,nr,6,950,repair|renew|adverse,Assumed count and rate; roof covering excludes assumed openings
+W09,Rainwater goods renewal,m,60,75,repair|renew|adverse,Two assumed 30m elevations
+W10,Local cladding repairs,m2,80,95,repair|renew|adverse,Assumed damage and installed rate
+W11,Industrial floor patch repair,m2,60,95,repair|renew|adverse,Assumed 10 percent of 600m2 slab
+W12,Floor preparation and coating,m2,600,22,repair|renew|adverse,Assumed gross floor area
+W13,Electrical and emergency lighting upgrade,allowance,1,22000,repair|renew|adverse,Assumed MEP package; test first
+W14,Fire and access compliance allowance,allowance,1,12500,repair|renew|adverse,Assumed; no compliance claim
+W15,Welfare and decoration package,allowance,1,10000,repair|renew|adverse,Assumed scope
+W16,Services commissioning and handover,allowance,1,4500,repair|renew|adverse,Assumed specialist allowance
+W17,Local secondary steelwork remediation,allowance,1,25000,adverse,Conditional engineer-designed repair allowance
+W18,Additional drainage and slab investigation/repair,allowance,1,15000,adverse,Conditional scope
