@@ -1,0 +1,21 @@
+id,category,description,quantity,unit,rate,rate_basis
+B01,Labour,Strip out and remove sanitaryware and finishes,12,hr,22,Assumption
+B02,Waste,Waste collection and licensed disposal,1,lot,160,Assumption
+B03,Labour,Plumbing removal installation and functional testing,24,hr,42,Assumption
+B04,Labour,Electrical alterations fan and testing,6,hr,48,Assumption
+B05,Labour,Tiling walls and floor including grouting,24,hr,35,Assumption
+B06,Labour,Substrate preparation waterproofing and making good,8,hr,28,Assumption
+B07,Materials,1700 x 700 acrylic bath body,1,nr,112.50,BA01 conditional VAT normalization
+B08,Materials,550 mm pedestal basin,1,nr,50,BA03 conditional VAT normalization
+B09,Materials,Close coupled WC and seat,1,nr,90,Assumption
+B10,Materials,Bath and basin taps,1,lot,100,Assumption
+B11,Materials,Bath panel,1,nr,50,Assumption
+B12,Materials,Supply pipes traps wastes and valves,1,lot,125,Assumption
+B13,Materials,Wall tile packs 1 m2 each,21,pack,10,BA02 conditional VAT normalization
+B14,Materials,Suitably rated floor tiles procurement allowance,6,m2,25,Assumption
+B15,Materials,Compatible adhesive and grout,1,lot,115,Assumption
+B16,Materials,Substrate repairs and wet-area waterproofing system,1,lot,220,Assumption
+B17,Materials,Fan duct and electrical fittings,1,lot,150,Assumption
+B18,Logistics,Delivery charges,1,lot,70,Assumption
+B19,Materials,Decoration trims and sealant,1,lot,95,Assumption
+B20,Logistics,Resident protection and temporary WC allowance,1,lot,120,Assumption
