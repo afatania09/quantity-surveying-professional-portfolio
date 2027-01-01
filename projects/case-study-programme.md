@@ -36,9 +36,9 @@ All six have an explicit practical evidence gap. “Desktop v1” is not a quali
 |---|---|---|---|---|
 | 16 | Advanced | Shelley Gardens flat conversion | Reconcile retained/as-built and remedial scope; cost roof alterations, conversion and specification separately. | Desktop study v1 |
 | 17 | Intermediate | Preston Road infill dwelling | Elemental cost plan for new house; boundary and constrained access cost risk; sensitivity. | Desktop study v1 |
-| 18 | Advanced | Ealing Road warehouse-to-housing | Demolition allowances, retained site constraints, contamination risk and nine-home elemental budget. | Public-source screened brief |
-| 19 | Advanced | Elsley Primary School expansion | Compare decant and phasing cost, temporary classrooms, contractor preliminaries and tender packages. | Public-source screened brief |
-| 20 | Complex | London Road SEND school | Specialist fit-out and drainage cost drivers; cost per place only after comparable scope documented. | Public-source screened brief |
+| 18 | Advanced | Ealing Road warehouse-to-housing | Demolition allowances, retained site constraints, contamination risk and nine-home elemental budget. | Desktop study v1 |
+| 19 | Advanced | Elsley Primary School expansion | Compare decant and phasing cost, temporary classrooms, contractor preliminaries and tender packages. | Desktop study v1 |
+| 20 | Complex | London Road SEND school | Specialist fit-out and drainage cost drivers; cost per place only after comparable scope documented. | Desktop study v1 |
 | 21 | Complex | Elm Road / St Johns Road aparthotel | Separate guest-room fit-out from basement and community space; package procurement and cash flow. | Public-source screened brief |
 | 22 | Complex | Bridgewater Road industrial/residential co-location | Incremental scope and area sensitivity, commercial change register, high-rise design and procurement allowances. | Desktop study v1 |
 | 23 | Complex | High Road student accommodation | Cost per bedspace, circulation/communal GIA, facade and lifts, tender scope and lifecycle costs. | Public-source screened brief |
@@ -48,4 +48,4 @@ All six have an explicit practical evidence gap. “Desktop v1” is not a quali
 | 27 | Advanced | Barham Park maintenance and procurement | Reconcile published budget, reserve and value-engineering sensitivity; NRM 3 maintenance cost planning. | Desktop study v1 |
 | 28 | Basic | The Fairway conservation windows and porch | Schedule assumed window counts and sizes; compare repair vs replacements and resource rates. | Desktop study v1 |
 
-[Case briefs, source links and detailed studies](wembley-case-studies.md). Programme now 28 distinct planned cases: 11 desktop studies (including five new local studies), four existing partial studies, eight screened local briefs and five original proposed cases. Count reflects study development only, not actual RICS competence. For generic roof/window/heritage topics, cross-reference local studies rather than duplicate outcomes; any future generic case must have distinct scope and evidence.
+[Case briefs, source links and detailed studies](wembley-case-studies.md). Programme now 28 distinct planned cases: 14 desktop studies (including eight local studies), four existing partial studies, five screened local briefs and five original proposed cases. Count reflects study development only, not actual RICS competence. For generic roof/window/heritage topics, cross-reference local studies rather than duplicate outcomes; any future generic case must have distinct scope and evidence.
