@@ -1,7 +1,7 @@
 # Wembley and Brent local case-study series (C16–C28)
 **Quantity Surveying and Construction | 1 January 2027 | independent desktop learning**
 
-Thirteen distinct public project briefs; five developed studies and eight screened cases awaiting detailed investigation. These are historic records, not evidence of current permissions, works, condition, actual personal experience or client instructions. For each project, verify the issued planning notice, decision date, approved drawings/revisions and relevant conditions from Brent's planning portal; do not republish applicant details or third-party drawings. Committee resolutions may be conditional. No site visits, private access or photographs assumed. For private dwellings, use only public planning context; obtain explicit permission for any inspection or measurements.
+Thirteen distinct public project briefs; eight developed studies and five screened cases awaiting detailed investigation. These are historic records, not evidence of current permissions, works, condition, actual personal experience or client instructions. For each project, verify the issued planning notice, decision date, approved drawings/revisions and relevant conditions from Brent's planning portal; do not republish applicant details or third-party drawings. Committee resolutions may be conditional. No site visits, private access or photographs assumed. For private dwellings, use only public planning context; obtain explicit permission for any inspection or measurements.
 
 ## Sourced local case briefs
 ### C16 — Shelley Gardens flat conversion (Advanced)
@@ -21,28 +21,28 @@ Thirteen distinct public project briefs; five developed studies and eight screen
 - [Developed desktop study](C17-preston-road/README.md).
 
 ### C18 — Ealing Road warehouse-to-housing (Advanced)
-- **Planning/public evidence:** 19/1761, 2019-11-13. [Committee record](https://democracy.brent.gov.uk/ieIssueDetails.aspx?IId=48509&Opt=3) · [Report or linked report index](https://democracy.brent.gov.uk/ieIssueDetails.aspx?IId=48509&Opt=3).
-- **Verified document context:** Warehouse demolition and nine homes (eight two-bed, one one-bed); conditional resolution with obscured-glazing condition.
+- **Planning/public evidence:** 19/1761, 2019-11-13. [Committee record](https://democracy.brent.gov.uk/ieIssueDetails.aspx?IId=48509&Opt=3) · [Officer report](https://democracy.brent.gov.uk/documents/s91175/19.1761%20-%20290B%20Ealing%20Road.pdf).
+- **Verified document context:** Warehouse demolition and nine homes; 777.46 m² planning floorspace, indicative 2019 CIL £276,731.58; unit description/paragraph 12 inconsistent; conditional resolution.
 - **Discipline-specific exercise:** Demolition allowances, retained site constraints, contamination risk and nine-home elemental budget.
 - **CAD learning themes:** Quantification and costing; Risk management.
 - **Practical evidence still required:** Site-specific demolition/ground quantities and specialist quotes; actual risk advice.
-- Screened source brief; detailed model/report not yet developed.
+- [Developed desktop study](C18-ealing-road/README.md).
 
 ### C19 — Elsley Primary School expansion (Advanced)
-- **Planning/public evidence:** 16/0223, 2016-05-09. [Committee record](https://democracy.brent.gov.uk/ieIssueDetails.aspx?IId=21317&Opt=3) · [Report or linked report index](https://democracy.brent.gov.uk/ieIssueDetails.aspx?IId=21317&Opt=3).
-- **Verified document context:** Expansion from two to four forms of entry, a 16-classroom block, nursery, alterations and temporary classrooms; conditional committee decision.
+- **Planning/public evidence:** 16/0223, 2016-05-09. [Committee record](https://democracy.brent.gov.uk/ieIssueDetails.aspx?IId=21317&Opt=3) · [Officer report](https://democracy.brent.gov.uk/documents/s39877/5%20Elsley%20Primary%20Sch.pdf).
+- **Verified document context:** Two to four forms of entry; 2,021.9 m² new planning floorspace; 2016 tender £7.399m; 2019 contractor insolvency and termination approval.
 - **Discipline-specific exercise:** Compare decant and phasing cost, temporary classrooms, contractor preliminaries and tender packages.
 - **CAD learning themes:** Procurement and tendering; Project finance (control and reporting).
 - **Practical evidence still required:** Actual phasing tender comparisons and cost forecast with programme.
-- Screened source brief; detailed model/report not yet developed.
+- [Developed desktop study](C19-elsley-primary/README.md).
 
 ### C20 — London Road SEND school (Complex)
 - **Planning/public evidence:** 23/2805, 2023-12-13. [Committee record](https://democracy.brent.gov.uk/ieDecisionDetails.aspx?Id=6806) · [Report or linked report index](https://democracy.brent.gov.uk/documents/s138050/4.%2023.2805%20Wembley%20Youth%20Centre.pdf).
-- **Verified document context:** New SEND school for 150 secondary pupils per report; 2–3 storeys; conditional committee resolution.
+- **Verified document context:** New SEND school for 150 pupils; published 2026 revised combined contract £22.204m and authority to agree main-works final account.
 - **Discipline-specific exercise:** Specialist fit-out and drainage cost drivers; cost per place only after comparable scope documented.
 - **CAD learning themes:** Construction technology and environmental services; Design economics and cost planning.
 - **Practical evidence still required:** Personally reviewed specification costs and option advice.
-- Screened source brief; detailed model/report not yet developed.
+- [Developed desktop study](C20-london-road-send/README.md).
 
 ### C21 — Elm Road / St Johns Road aparthotel (Complex)
 - **Planning/public evidence:** Committee item 5, 2024-11-13. [Committee record](https://democracy.brent.gov.uk/mgAi.aspx?ID=71824) · [Report or linked report index](https://democracy.brent.gov.uk/documents/s145944/1-11%20Elm%20Road%20and%2010-12%20St%20Johns%20Road%20Final%20Committee%20Report%2005.11.2024.pdf).
