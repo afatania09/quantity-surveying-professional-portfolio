@@ -1,0 +1,31 @@
+case,option,id,description,unit,quantity,rate_gbp,class,basis
+C16,conversion,S01,Roof alteration covering allowance,m2,65,220,works,Assumed roof area and rate; not measured
+C16,conversion,S02,Temporary weather protection,sum,1,4500,works,Assumed separate temporary package; avoid prelims duplication
+C16,conversion,S03,Internal conversion fabric/finishes,m2,210.5,350,works,Report flat areas 93.5+117; rate assumed; excludes other listed packages
+C16,conversion,S04,Separating floor acoustic/fire allowance,m2,75,120,works,Assumed separating floor area; specialist design needed
+C16,conversion,S05,Kitchens,nr,2,9500,works,Two proposed flats; one kitchen each assumed
+C16,conversion,S06,Bathrooms,nr,2,6500,works,One per flat assumed
+C16,conversion,S07,MEP upgrade per flat,nr,2,12000,works,Assumed scope; excludes major utility diversion
+C16,conversion,S08,Fire door package,nr,8,550,works,Assumed count; not a fire specification
+C16,conversion,S09,Independent surveys/design fees,sum,1,6500,fees,Assumed
+C17,newbuild,P01,Substructure,m2,93,230,works,Reported GIA used as elemental denominator; rate assumed
+C17,newbuild,P02,Frame and upper floors,m2,93,400,works,GIA proxy; rate assumed
+C17,newbuild,P03,Roof and drainage,m2,93,150,works,GIA proxy; rate assumed
+C17,newbuild,P04,External walls/windows/doors,m2,93,260,works,GIA proxy; rate assumed
+C17,newbuild,P05,Internal partitions/stairs/doors,m2,93,230,works,GIA proxy; rate assumed
+C17,newbuild,P06,Internal finishes,m2,93,165,works,GIA proxy; rate assumed
+C17,newbuild,P07,Engineering services,m2,93,330,works,GIA proxy; rate assumed
+C17,newbuild,P08,Fittings and equipment,m2,93,105,works,GIA proxy; rate assumed
+C17,newbuild,P09,External and boundary works,sum,1,9500,works,Assumed
+C17,newbuild,P10,Connections,sum,1,12000,works,Assumed
+C17,newbuild,P11,Constrained logistics package,sum,1,9000,works,Assumed separate special works; exclude from general preliminaries
+C17,newbuild,P12,Client design/survey/approval allowance,sum,1,21000,fees,Assumed; validate statutory charges
+C28,repair,F01,Timber window repairs,nr,3,500,works,Count and rate assumed
+C28,repair,F02,Secondary glazing to windows,nr,3,550,works,Count and rate assumed
+C28,repair,F03,Porch door refurbishment,nr,1,500,works,Assumed scope
+C28,repair,F04,Making good and access,sum,1,450,works,Assumed specialist item; check prelim boundaries
+C28,repair,F05,Survey and conservation advice,sum,1,350,fees,Assumed
+C28,replace,F01,Double glazed windows,nr,3,950,works,Count and rate assumed; subject to consent
+C28,replace,F02,Porch door replacement,nr,1,1600,works,Assumed
+C28,replace,F03,Making good and access,sum,1,650,works,Assumed specialist item; check prelim boundaries
+C28,replace,F04,Survey and conservation advice,sum,1,350,fees,Assumed
