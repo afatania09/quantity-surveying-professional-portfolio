@@ -4,6 +4,9 @@ Professional quantity surveying portfolio aligned with RICS competencies, incorp
 ## Portfolio navigation
 - [Progressive case-study programme — 28 cases](projects/case-study-programme.md)
 - [Wembley and Brent — 13 local case briefs](projects/wembley-case-studies.md)
+- [C18 — Ealing Road housing](projects/C18-ealing-road/README.md)
+- [C19 — Elsley Primary School](projects/C19-elsley-primary/README.md)
+- [C20 — London Road SEND school](projects/C20-london-road-send/README.md)
 - [CAD competency mapping](competencies/wembley-cad-map.csv)
 - [C02 — bathroom renewal](projects/C02-bathroom/README.md)
 - [C04 — Victorian auction terrace, damp appraisal](projects/C04-mustow-street/README.md)
