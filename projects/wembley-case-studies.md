@@ -1,7 +1,7 @@
 # Wembley and Brent local case-study series (C16–C28)
 **Quantity Surveying and Construction | 1 January 2027 | independent desktop learning**
 
-Thirteen distinct public project briefs; eight developed studies and five screened cases awaiting detailed investigation. These are historic records, not evidence of current permissions, works, condition, actual personal experience or client instructions. For each project, verify the issued planning notice, decision date, approved drawings/revisions and relevant conditions from Brent's planning portal; do not republish applicant details or third-party drawings. Committee resolutions may be conditional. No site visits, private access or photographs assumed. For private dwellings, use only public planning context; obtain explicit permission for any inspection or measurements.
+Thirteen distinct public project briefs; eleven developed studies and two screened cases awaiting detailed investigation. These are historic records, not evidence of current permissions, works, condition, actual personal experience or client instructions. For each project, verify the issued planning notice, decision date, approved drawings/revisions and relevant conditions from Brent's planning portal; do not republish applicant details or third-party drawings. Committee resolutions may be conditional. No site visits, private access or photographs assumed. For private dwellings, use only public planning context; obtain explicit permission for any inspection or measurements.
 
 ## Sourced local case briefs
 ### C16 — Shelley Gardens flat conversion (Advanced)
@@ -45,12 +45,12 @@ Thirteen distinct public project briefs; eight developed studies and five screen
 - [Developed desktop study](C20-london-road-send/README.md).
 
 ### C21 — Elm Road / St Johns Road aparthotel (Complex)
-- **Planning/public evidence:** Committee item 5, 2024-11-13. [Committee record](https://democracy.brent.gov.uk/mgAi.aspx?ID=71824) · [Report or linked report index](https://democracy.brent.gov.uk/documents/s145944/1-11%20Elm%20Road%20and%2010-12%20St%20Johns%20Road%20Final%20Committee%20Report%2005.11.2024.pdf).
+- **Planning/public evidence:** 23/3250, 2024-11-13. [Committee record](https://democracy.brent.gov.uk/mgAi.aspx?ID=71824) · [Report or linked report index](https://democracy.brent.gov.uk/documents/s145944/1-11%20Elm%20Road%20and%2010-12%20St%20Johns%20Road%20Final%20Committee%20Report%2005.11.2024.pdf).
 - **Verified document context:** 318 rooms in stepped 6/8/10-storey building plus basement; 220 m² community space planned versus 145 m² existing; conditional GLA/S106 resolution.
 - **Discipline-specific exercise:** Separate guest-room fit-out from basement and community space; package procurement and cash flow.
 - **CAD learning themes:** Project finance (control and reporting); Procurement and tendering.
 - **Practical evidence still required:** Real package costs, tender assessment and reported cash flow.
-- Screened source brief; detailed model/report not yet developed.
+- [Developed desktop study](C21-elm-road/README.md).
 
 ### C22 — Bridgewater Road industrial/residential co-location (Complex)
 - **Planning/public evidence:** 21/3941, 2022-09-13. [Committee record](https://democracy.brent.gov.uk/mgAi.aspx?ID=62260) · [Report or linked report index](https://democracy.brent.gov.uk/documents/s125025/4.%2021.3941%20Bridgewater%20Road.pdf).
@@ -66,15 +66,15 @@ Thirteen distinct public project briefs; eight developed studies and five screen
 - **Discipline-specific exercise:** Cost per bedspace, circulation/communal GIA, facade and lifts, tender scope and lifecycle costs.
 - **CAD learning themes:** Quantification and costing; Construction technology and environmental services.
 - **Practical evidence still required:** Actual floor area/bed-space cost plan and checked assumptions.
-- Screened source brief; detailed model/report not yet developed.
+- [Developed desktop study](C23-high-road-students/README.md).
 
 ### C24 — Olympic Way mixed-use and hotel extension (Complex)
-- **Planning/public evidence:** 21/2130, 2023-05-10. [Committee record](https://democracy.brent.gov.uk/ieIssueDetails.aspx?IId=69620&Opt=3) · [Report or linked report index](https://democracy.brent.gov.uk/ieIssueDetails.aspx?IId=69620&Opt=3).
+- **Planning/public evidence:** 21/2130, 2023-05-10. [Committee record](https://democracy.brent.gov.uk/ieIssueDetails.aspx?IId=69620&Opt=3) · [Officer report](https://democracy.brent.gov.uk/documents/s131989/4.%2021.2130%20Olympic%20House.pdf).
 - **Verified document context:** 172 apartments, 260 new hotel rooms and 95 proposed added rooms at existing hotel, new 9/22/25-storey blocks; conditional GLA/S106 resolution.
 - **Discipline-specific exercise:** Separate new-build from extension; live operations allowance and cash-flow package sequencing.
 - **CAD learning themes:** Contract practice; Project finance (control and reporting).
 - **Practical evidence still required:** Actual programme/scope, change instructions, forecast and reasoned advice.
-- Screened source brief; detailed model/report not yet developed.
+- [Developed desktop study](C24-olympic-way/README.md).
 
 ### C25 — Fifth Way former skip-hire site (Complex)
 - **Planning/public evidence:** Committee item 4, 2024-11-13. [Committee record](https://democracy.brent.gov.uk/mgAi.aspx?ID=71823) · [Report or linked report index](https://democracy.brent.gov.uk/mgAi.aspx?ID=71823).
