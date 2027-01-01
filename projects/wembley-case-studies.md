@@ -1,7 +1,7 @@
 # Wembley and Brent local case-study series (C16–C28)
 **Quantity Surveying and Construction | 1 January 2027 | independent desktop learning**
 
-Thirteen distinct public project briefs; eleven developed studies and two screened cases awaiting detailed investigation. These are historic records, not evidence of current permissions, works, condition, actual personal experience or client instructions. For each project, verify the issued planning notice, decision date, approved drawings/revisions and relevant conditions from Brent's planning portal; do not republish applicant details or third-party drawings. Committee resolutions may be conditional. No site visits, private access or photographs assumed. For private dwellings, use only public planning context; obtain explicit permission for any inspection or measurements.
+Thirteen distinct public project briefs; all thirteen developed as desktop studies. These are historic records, not evidence of current permissions, works, condition, actual personal experience or client instructions. For each project, verify the issued planning notice, decision date, approved drawings/revisions and relevant conditions from Brent's planning portal; do not republish applicant details or third-party drawings. Committee resolutions may be conditional. No site visits, private access or photographs assumed. For private dwellings, use only public planning context; obtain explicit permission for any inspection or measurements.
 
 ## Sourced local case briefs
 ### C16 — Shelley Gardens flat conversion (Advanced)
@@ -77,20 +77,20 @@ Thirteen distinct public project briefs; eleven developed studies and two screen
 - [Developed desktop study](C24-olympic-way/README.md).
 
 ### C25 — Fifth Way former skip-hire site (Complex)
-- **Planning/public evidence:** Committee item 4, 2024-11-13. [Committee record](https://democracy.brent.gov.uk/mgAi.aspx?ID=71823) · [Report or linked report index](https://democracy.brent.gov.uk/mgAi.aspx?ID=71823).
-- **Verified document context:** Up to seven 5–15-storey buildings; student units, 1,232 m² light-industrial space and 100 m² café; conditional GLA/S106 resolution.
+- **Planning/public evidence:** 23/1426, 2024-11-13. [Committee record](https://democracy.brent.gov.uk/mgAi.aspx?ID=71823) · [Main report](https://democracy.brent.gov.uk/documents/s145943/Glynns%20Skip%20Hire%20Fifth%20Way%20Wembley%20HA9%200JD%20Final%20Committee%20Report%2005.11.2024.pdf) · [Supplement](https://democracy.brent.gov.uk/documents/s146112/Glynns%20Skip%20Hire%20Supplementary%20Item.pdf).
+- **Verified document context:** 2024 proposal: 759 bedspaces in seven blocks, 1,232 m² light-industrial space and 100 m² café; later 2026 northern proposal differs; separate scopes.
 - **Discipline-specific exercise:** Brownfield abnormals and separate cost centres; multi-block phasing and infrastructure.
 - **CAD learning themes:** Risk management; Procurement and tendering.
 - **Practical evidence still required:** Verified brownfield investigations, tender evidence and risk allocation advice.
-- Screened source brief; detailed model/report not yet developed.
+- [Detailed desktop case C25](C25-fifth-way/README.md) · [Supplemental evidence ledger](../evidence/wembley-C25-C26-source-register.csv).
 
 ### C26 — Former Brent Town Hall heritage conversion (Advanced)
 - **Planning/public evidence:** 13/1996, 2013-09-18. [Committee record](https://democracy.brent.gov.uk/ieListDocuments.aspx?MId=2101) · [Report or linked report index](https://democracy.brent.gov.uk/documents/s19118/03%20Brent%20Town%20Hall%201996.pdf).
-- **Verified document context:** Grade II civic building converted in proposal to international school, ancillary demolition and 2/3-storey extension; officer recommended listed building consent subject to referral.
+- **Verified document context:** Grade II civic building adapted to international school: 8,095 m² retained and 4,485 m² new in the 2013 proposal; conditional resolutions, completion reported in 2015.
 - **Discipline-specific exercise:** Conservation-specific work packages, specialist contingencies, temporary protection and inspection-linked payments.
 - **CAD learning themes:** Construction technology and environmental services; Quantification and costing.
 - **Practical evidence still required:** Measured conservation work, specialist tenders and scope review.
-- Screened source brief; detailed model/report not yet developed.
+- [Detailed desktop case C26](C26-brent-town-hall/README.md) · [Supplemental evidence ledger](../evidence/wembley-C25-C26-source-register.csv).
 
 ### C27 — Barham Park maintenance and procurement (Advanced)
 - **Planning/public evidence:** Trust committee report, 2025-09-09. [Committee record](https://democracy.brent.gov.uk/documents/s152258/07.%20Barham%20Park%20Operational%20Strategic%20Property%20Update.pdf#page=4) · [Report or linked report index](https://democracy.brent.gov.uk/documents/s152258/07.%20Barham%20Park%20Operational%20Strategic%20Property%20Update.pdf#page=4).
